@@ -17,7 +17,7 @@ export default function HomePage() {
       id: 2,
       title: 'Python for Data Science',
       instructor: 'Jane Instructor',
-      rating: 4.9,
+      rating: 4.8,
       students: 890,
       price: 109.99,
       image: 'https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=600'
