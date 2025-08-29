@@ -18,7 +18,7 @@ export default function HomePage() {
       title: 'Python for Data Science',
       instructor: 'Jane Instructor',
       rating: 4.8,
-      students: 890,
+      students: 490,
       price: 109.99,
       image: 'https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=600'
     },
@@ -27,6 +27,15 @@ export default function HomePage() {
       title: 'UI/UX Design Fundamentals',
       instructor: 'Jane Instructor',
       rating: 4.7,
+      students: 475,
+      price: 69.99,
+      image: 'https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=600'
+    }
+     {
+      id: 4,
+      title: 'Java Fullstack',
+      instructor: 'Jane Instructor',
+      rating: 5.0,
       students: 675,
       price: 69.99,
       image: 'https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=600'
